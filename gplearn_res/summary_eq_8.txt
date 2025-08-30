@@ -1,0 +1,11 @@
+--------------------
+GT Equation #8: y = (((-1.1088402764236214 + -1.2288853125480579) / (exp(y2) + y3)) - 0.40873735511015363) / 8.199685097544714
+Pred Equation #8: y = mul(sub(X1, X7), mul(X2, inv(mul(mul(X1, X1), inv(mul(X10, inv(mul(add(mul(X2, inv(sub(mul(X2, add(X6, X7)), X7))), X7), add(sub(X2, X2), mul(inv(sub(X2, X2)), inv(mul(sub(inv(div(X11, X6)), X0), mul(sub(X2, X2), neg(X7))))))))))))))
+Loss: 1.108765, Complexity: 51
+
+Additional Metrics:
+  R2 Score: -0.001418
+  MSE: 1.108765
+  MAE: 0.279539
+  Runtime: 170291.62 seconds
+--------------------

@@ -1,0 +1,862 @@
+--------------------
+Starting Evaluation
+
+
+Found 2 iteration records in pysr_logs.log, final: 0
+Written 0 iterations to n_iterations.txt
+--------------------
+GT Equation #0:  F = mu * N
+Pred Equation #0:  F = mu * N
+Score: 16.254192347765503, Loss: 8.467997e-05, Complexity: 3
+
+Input Variable Order: {'x0': 'F', 'x1': 'C', 'x2': 'A', 'x3': 'mu', 'x4': 'N', 'x5': 'D', 'x6': 'G', 'x7': 'H', 'x8': 'I', 'x9': 'B', 'x10': 'E'}
+PySR Model:  PySRRegressor.equations_ = [
+	   pick      score    equation         loss  complexity
+	0         0.000000  0.10035627  9159.641000           1
+	1         2.245001     sin(x4)   970.256900           2
+	2  >>>>  16.254192     x3 * x4     0.000085           3
+]
+--------------------
+
+
+Found 3 iteration records in pysr_logs.log, final: 50
+Written 50 iterations to n_iterations.txt
+--------------------
+GT Equation #1:  E = q / (4 * pi * e * r^2)
+Pred Equation #1:  E = ((q * ((12.780968 / r) * (2.194689e9 / ((r / q) + 2.6636803)))) / r) - G
+Score: 0.34987882005437126, Loss: 0.23806679, Complexity: 17
+
+Input Variable Order: {'x0': 'e', 'x1': 'F', 'x2': 'A', 'x3': 'D', 'x4': 'G', 'x5': 'r', 'x6': 'C', 'x7': 'H', 'x8': 'B', 'x9': 'E', 'x10': 'q'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick     score  ...      loss  complexity
+	0         0.000000  ...  0.999999           1
+	1         0.000251  ...  0.999747           2
+	2         0.001051  ...  0.998698           3
+	3         0.009101  ...  0.989649           4
+	4         0.003704  ...  0.982345           6
+	5         0.044553  ...  0.898599           8
+	6         0.111897  ...  0.803471           9
+	7         0.344002  ...  0.569603          10
+	8         0.244415  ...  0.349362          12
+	9         0.008419  ...  0.337792          16
+	10  >>>>  0.349879  ...  0.238067          17
+	11        0.163871  ...  0.202083          18
+	12        0.010038  ...  0.200065          19
+	13        0.060833  ...  0.188257          20
+	14        0.005607  ...  0.187205          21
+	15        0.027115  ...  0.182197          22
+	16        0.012583  ...  0.179919          23
+	17        0.026350  ...  0.175240          24
+	18        0.001344  ...  0.175004          25
+	
+	[19 rows x 5 columns]
+]
+--------------------
+
+
+Found 5 iteration records in pysr_logs.log, final: 0
+Written 0 iterations to n_iterations.txt
+--------------------
+GT Equation #2:  F = q * E
+Pred Equation #2:  F = q * E
+Score: 10.42595158892149, Loss: 0.00012725515, Complexity: 3
+
+Input Variable Order: {'x0': 'E', 'x1': 'A', 'x2': 'C', 'x3': 'B', 'x4': 'H', 'x5': 'F', 'x6': 'E', 'x7': 'q', 'x8': 'D', 'x9': 'G', 'x10': 'I'}
+PySR Model:  PySRRegressor.equations_ = [
+	   pick      score equation      loss  complexity
+	0         0.000000  sin(x6)  4.291495           2
+	1  >>>>  10.425952  x7 * x6  0.000127           3
+]
+--------------------
+
+
+Found 7 iteration records in pysr_logs.log, final: 0
+Written 0 iterations to n_iterations.txt
+--------------------
+GT Equation #3:  U = m * g * z
+Pred Equation #3:  U = g * (z * m)
+Score: 9.060406911287398, Loss: 0.00012707546, Complexity: 5
+
+Input Variable Order: {'x0': 'F', 'x1': 'D', 'x2': 'A', 'x3': 'B', 'x4': 'H', 'x5': 'G', 'x6': 'g', 'x7': 'C', 'x8': 'E', 'x9': 'z', 'x10': 'm'}
+PySR Model:  PySRRegressor.equations_ = [
+	   pick     score              equation        loss  complexity
+	0        0.000000           -0.18518299  403.703370           1
+	1        2.881586               x9 * x9    1.268085           3
+	2        0.147830  0.4126277 * sin(x10)    1.093821           4
+	3  >>>>  9.060407       x6 * (x9 * x10)    0.000127           5
+]
+--------------------
+
+
+Found 8 iteration records in pysr_logs.log, final: 50
+Written 50 iterations to n_iterations.txt
+--------------------
+GT Equation #4:  U = k * x^2 / 2
+Pred Equation #4:  U = x * ((k * x) / ((A / (((k * x) * (k * x)) * x)) - -1.9113857))
+Score: 0.13269018028432975, Loss: 0.1376138, Complexity: 19
+
+Input Variable Order: {'x0': 'C', 'x1': 'x', 'x2': 'F', 'x3': 'k', 'x4': 'D', 'x5': 'A', 'x6': 'H', 'x7': 'G', 'x8': 'E', 'x9': 'B', 'x10': 'I'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick     score  ...      loss  complexity
+	0         0.000000  ...  0.997895           1
+	1         0.007681  ...  0.982682           3
+	2         0.006134  ...  0.970700           5
+	3         0.246337  ...  0.593089           7
+	4         0.031173  ...  0.574885           8
+	5         0.227685  ...  0.457824           9
+	6         0.301061  ...  0.250727          11
+	7         0.005039  ...  0.249467          12
+	8         0.287933  ...  0.187053          13
+	9         0.125562  ...  0.164981          14
+	10        0.002834  ...  0.164049          16
+	11        0.036191  ...  0.158218          17
+	12        0.006830  ...  0.157141          18
+	13  >>>>  0.132690  ...  0.137614          19
+	14        0.000801  ...  0.137504          20
+	15        0.084465  ...  0.126366          21
+	16        0.001061  ...  0.126232          22
+	17        0.020898  ...  0.123622          23
+	18        0.003584  ...  0.123179          24
+	19        0.011110  ...  0.121819          25
+	
+	[20 rows x 5 columns]
+]
+--------------------
+
+
+Found 9 iteration records in pysr_logs.log, final: 50
+Written 50 iterations to n_iterations.txt
+--------------------
+GT Equation #5:  T = r * F * sin(theta)
+Pred Equation #5:  T = (sin(theta) * (r * F)) - ((cos(F) + 0.22073522) * -0.000991746)
+Score: 0.14075605509034222, Loss: 0.004600935, Complexity: 13
+
+Input Variable Order: {'x0': 'H', 'x1': 'A', 'x2': 'r', 'x3': 'theta', 'x4': 'C', 'x5': 'B', 'x6': 'E', 'x7': 'D', 'x8': 'G', 'x9': 'F', 'x10': 'F'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick     score  ...      loss  complexity
+	0         0.000000  ...  0.999529           1
+	1         0.000687  ...  0.998158           3
+	2         0.170429  ...  0.841749           4
+	3         2.128181  ...  0.011931           6
+	4         0.017247  ...  0.011526           8
+	5         0.037608  ...  0.010691          10
+	6         0.561636  ...  0.006097          11
+	7   >>>>  0.140756  ...  0.004601          13
+	8         0.070573  ...  0.003995          15
+	9         0.048055  ...  0.003808          16
+	10        0.041692  ...  0.003652          17
+	11        0.020146  ...  0.003508          19
+	
+	[12 rows x 5 columns]
+]
+--------------------
+
+
+Found 10 iteration records in pysr_logs.log, final: 50
+Written 50 iterations to n_iterations.txt
+--------------------
+GT Equation #6:  L = m * r * v * sin(theta)
+Pred Equation #6:  L = ((((0.34063652 / (G + v)) - r) * (sin(theta) * (m * v))) / -0.9827787) / 0.9898331
+Score: 0.13622034311449857, Loss: 0.08418376, Complexity: 18
+
+Input Variable Order: {'x0': 'B', 'x1': 'm', 'x2': 'D', 'x3': 'v', 'x4': 'E', 'x5': 'A', 'x6': 'G', 'x7': 'C', 'x8': 'r', 'x9': 'F', 'x10': 'theta'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick         score  ...      loss  complexity
+	0         0.000000e+00  ...  0.998760           1
+	1         2.113476e-03  ...  0.994547           3
+	2         2.835859e-03  ...  0.991731           4
+	3         8.335271e-05  ...  0.991648           5
+	4         2.954212e-02  ...  0.962781           6
+	5         4.057993e-01  ...  0.427617           8
+	6         4.515219e-01  ...  0.173328          10
+	7         1.644314e-01  ...  0.124751          12
+	8         4.007979e-08  ...  0.124751          14
+	9         1.096695e-01  ...  0.111793          15
+	10        1.120865e-02  ...  0.110547          16
+	11  >>>>  1.362203e-01  ...  0.084184          18
+	12        4.462752e-02  ...  0.076995          20
+	13        1.810457e-03  ...  0.076717          22
+	14        2.601511e-02  ...  0.074747          23
+	15        1.550832e-02  ...  0.073597          24
+	16        3.978386e-02  ...  0.070726          25
+	
+	[17 rows x 5 columns]
+]
+--------------------
+
+
+Found 12 iteration records in pysr_logs.log, final: 0
+Written 0 iterations to n_iterations.txt
+--------------------
+GT Equation #7:  V = q / C
+Pred Equation #7:  V = (q / C) - q
+Score: 2.075909393454732, Loss: 0.00020496712, Complexity: 5
+
+Input Variable Order: {'x0': 'H', 'x1': 'q', 'x2': 'G', 'x3': 'A', 'x4': 'E', 'x5': 'C', 'x6': 'B', 'x7': 'I', 'x8': 'C', 'x9': 'D', 'x10': 'F'}
+PySR Model:  PySRRegressor.equations_ = [
+	   pick     score                         equation      loss  complexity
+	0        0.000000                      0.037696227  0.827767           1
+	1  >>>>  2.075909                   (x1 / x5) - x1  0.000205           5
+	2        0.025322  ((x1 / x5) - 0.0003182986) + x1  0.000195           7
+]
+--------------------
+
+
+Found 13 iteration records in pysr_logs.log, final: 50
+Written 50 iterations to n_iterations.txt
+--------------------
+GT Equation #8:  n = sin(theta1) / theta2
+Pred Equation #8:  n = (sin(theta1) / theta2) + (-0.0077109295 / (exp(sin(G)) * G))
+Score: 0.4624200716041763, Loss: 0.0007502093, Complexity: 12
+
+Input Variable Order: {'x0': 'E', 'x1': 'H', 'x2': 'C', 'x3': 'A', 'x4': 'G', 'x5': 'I', 'x6': 'theta1', 'x7': 'theta2', 'x8': 'D', 'x9': 'B', 'x10': 'F'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick     score  ...      loss  complexity
+	0         0.000000  ...  0.312957           1
+	1         0.207216  ...  0.254385           2
+	2         1.469707  ...  0.058507           3
+	3         2.754311  ...  0.003724           4
+	4         0.164812  ...  0.002678           6
+	5         0.370894  ...  0.001276           8
+	6         0.011690  ...  0.001246          10
+	7         0.045022  ...  0.001191          11
+	8   >>>>  0.462420  ...  0.000750          12
+	9         0.000003  ...  0.000750          13
+	10        0.050446  ...  0.000713          14
+	11        0.022978  ...  0.000697          15
+	12        0.013430  ...  0.000688          16
+	13        0.003731  ...  0.000685          17
+	14        0.015775  ...  0.000675          18
+	15        0.010253  ...  0.000661          20
+	
+	[16 rows x 5 columns]
+]
+--------------------
+
+
+Found 15 iteration records in pysr_logs.log, final: 11
+Written 11 iterations to n_iterations.txt
+--------------------
+GT Equation #9:  f = 1 / ((1/d1) + (n/d2))
+Pred Equation #9:  f = (2.8591805 / (((((n * 19.621717) / sin(d2)) - (((-19.62972 / sin(d1)) + -0.15280737) + d2)) / -0.6113821) * 2.4369774)) * -27.373207
+Score: 0.9840960648436349, Loss: 1.9226145e-06, Complexity: 23
+
+Input Variable Order: {'x0': 'A', 'x1': 'E', 'x2': 'G', 'x3': 'd2', 'x4': 'F', 'x5': 'd1', 'x6': 'H', 'x7': 'n', 'x8': 'B', 'x9': 'D', 'x10': 'C'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick         score  ...      loss  complexity
+	0         0.000000e+00  ...  0.673667           1
+	1         3.604082e-03  ...  0.668828           3
+	2         1.074369e-01  ...  0.600697           4
+	3         2.662914e-01  ...  0.460263           5
+	4         4.345339e-08  ...  0.460263           6
+	5         9.227315e-03  ...  0.456036           7
+	6         6.468811e-06  ...  0.456033           8
+	7         5.514430e-02  ...  0.431566           9
+	8         8.604006e-04  ...  0.431195          10
+	9         2.598860e-01  ...  0.332511          11
+	10        5.849766e-05  ...  0.332473          13
+	11        9.956850e-01  ...  0.122839          14
+	12        4.344343e+00  ...  0.001594          15
+	13        1.329806e-03  ...  0.001592          16
+	14        1.849421e+00  ...  0.000251          17
+	15        7.121700e-03  ...  0.000249          18
+	16        1.910615e-01  ...  0.000205          19
+	17        1.351736e+00  ...  0.000014          21
+	18  >>>>  9.840961e-01  ...  0.000002          23
+	
+	[19 rows x 5 columns]
+]
+--------------------
+
+
+Found 16 iteration records in pysr_logs.log, final: 50
+Written 50 iterations to n_iterations.txt
+--------------------
+GT Equation #10:  d = lam / (n * sin(theta))
+Pred Equation #10:  d = (lam / (exp(n - (lam / theta)) + n)) / sin(theta)
+Score: 0.18429741006459183, Loss: 0.09241888, Complexity: 13
+
+Input Variable Order: {'x0': 'n', 'x1': 'E', 'x2': 'F', 'x3': 'B', 'x4': 'theta', 'x5': 'D', 'x6': 'H', 'x7': 'A', 'x8': 'lam', 'x9': 'G', 'x10': 'C'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick     score  ...      loss  complexity
+	0         0.000000  ...  0.999688           1
+	1         0.000088  ...  0.999512           3
+	2         0.009177  ...  0.990382           4
+	3         0.222078  ...  0.793150           5
+	4         0.405030  ...  0.528997           6
+	5         0.150545  ...  0.391464           8
+	6         0.506455  ...  0.142164          10
+	7         0.122253  ...  0.125805          11
+	8         0.124102  ...  0.111122          12
+	9   >>>>  0.184297  ...  0.092419          13
+	10        0.024033  ...  0.088082          15
+	11        0.005724  ...  0.087579          16
+	12        0.026324  ...  0.085304          17
+	13        0.057430  ...  0.080543          18
+	14        0.005793  ...  0.079615          20
+	15        0.003447  ...  0.079341          21
+	16        0.000634  ...  0.079140          25
+	
+	[17 rows x 5 columns]
+]
+--------------------
+
+
+Found 17 iteration records in pysr_logs.log, final: 50
+Written 50 iterations to n_iterations.txt
+--------------------
+GT Equation #11:  v = mu * q * V / d
+Pred Equation #11:  v = (((V - d) * ((mu - 0.5322272) * q)) / d) - 429.5646
+Score: 0.24355050490048227, Loss: 0.18013941, Complexity: 13
+
+Input Variable Order: {'x0': 'mu', 'x1': 'd', 'x2': 'E', 'x3': 'q', 'x4': 'G', 'x5': 'D', 'x6': 'F', 'x7': 'V', 'x8': 'C', 'x9': 'B', 'x10': 'A'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick     score  ...      loss  complexity
+	0         0.000000  ...  0.979833           1
+	1         0.006492  ...  0.967193           3
+	2         0.014770  ...  0.939040           5
+	3         0.039614  ...  0.867513           7
+	4         0.540515  ...  0.294300           9
+	5         0.123648  ...  0.229822          11
+	6         0.000023  ...  0.229817          12
+	7   >>>>  0.243551  ...  0.180139          13
+	8         0.044628  ...  0.172277          14
+	9         0.045590  ...  0.164599          15
+	10        0.034694  ...  0.158986          16
+	11        0.042813  ...  0.152323          17
+	12        0.046016  ...  0.145473          18
+	13        0.003906  ...  0.144341          20
+	14        0.068196  ...  0.134825          21
+	15        0.042961  ...  0.129156          22
+	16        0.000043  ...  0.129150          23
+	17        0.004885  ...  0.128521          24
+	18        0.000061  ...  0.128513          25
+	
+	[19 rows x 5 columns]
+]
+--------------------
+
+
+Found 18 iteration records in pysr_logs.log, final: 50
+Written 50 iterations to n_iterations.txt
+--------------------
+GT Equation #12:  c = sqrt(gam * P / p)
+Pred Equation #12:  c = ((log(P / (p / gam)) * 1.4295514) + -0.084444985) + (2.6699107 / exp(P / (p / gam)))
+Score: 0.077239872098946, Loss: 0.0005819521, Complexity: 19
+
+Input Variable Order: {'x0': 'G', 'x1': 'D', 'x2': 'p', 'x3': 'P', 'x4': 'E', 'x5': 'C', 'x6': 'A', 'x7': 'F', 'x8': 'H', 'x9': 'B', 'x10': 'gam'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick     score  ...      loss  complexity
+	0         0.000000  ...  0.044266           1
+	1         0.120799  ...  0.034765           3
+	2         0.609785  ...  0.018894           4
+	3         0.656979  ...  0.009795           5
+	4         0.097784  ...  0.008055           7
+	5         2.321957  ...  0.000790           8
+	6         0.035376  ...  0.000763           9
+	7         0.002172  ...  0.000761          10
+	8         0.007274  ...  0.000744          13
+	9         0.048913  ...  0.000675          15
+	10        0.008118  ...  0.000670          16
+	11        0.031570  ...  0.000629          18
+	12  >>>>  0.077240  ...  0.000582          19
+	13        0.042052  ...  0.000558          20
+	14        0.040544  ...  0.000536          21
+	15        0.001246  ...  0.000534          23
+	16        0.076398  ...  0.000495          24
+	
+	[17 rows x 5 columns]
+]
+--------------------
+
+
+Found 19 iteration records in pysr_logs.log, final: 50
+Written 50 iterations to n_iterations.txt
+--------------------
+GT Equation #13:  J = k * (T2 - T1) * A / d
+Pred Equation #13:  J = k * (((-0.9386543 / d) - -0.7470041) * ((T1 - T2) * A))
+Score: 0.12316690362002848, Loss: 0.23123108, Complexity: 13
+
+Input Variable Order: {'x0': 'A', 'x1': 'A', 'x2': 'D', 'x3': 'd', 'x4': 'F', 'x5': 'B', 'x6': 'k', 'x7': 'T2', 'x8': 'E', 'x9': 'T1', 'x10': 'C'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick     score  ...      loss  complexity
+	0         0.000000  ...  0.994382           1
+	1         0.000214  ...  0.993955           3
+	2         0.000506  ...  0.993453           4
+	3         0.001229  ...  0.991014           6
+	4         0.009336  ...  0.981805           7
+	5         0.065563  ...  0.919500           8
+	6         0.197314  ...  0.754848           9
+	7         0.468382  ...  0.295820          11
+	8   >>>>  0.123167  ...  0.231231          13
+	9         0.009196  ...  0.227017          15
+	10        0.059017  ...  0.214007          16
+	11        0.008163  ...  0.212267          17
+	12        0.018002  ...  0.208480          18
+	13        0.001732  ...  0.208119          19
+	14        0.001297  ...  0.207849          20
+	15        0.086848  ...  0.190560          21
+	16        0.044682  ...  0.182232          22
+	17        0.003831  ...  0.180841          24
+	18        0.001323  ...  0.180602          25
+	
+	[19 rows x 5 columns]
+]
+--------------------
+
+
+Found 20 iteration records in pysr_logs.log, final: 50
+Written 50 iterations to n_iterations.txt
+--------------------
+GT Equation #14:  h = W / (4 * pi * r^2)
+Pred Equation #14:  h = ((((W / r) / r) - 9.950812) / (exp(9.950812 - (W / r)) + 9.469053)) * 0.77431834
+Score: 0.15423516356512104, Loss: 0.113070294, Complexity: 18
+
+Input Variable Order: {'x0': 'C', 'x1': 'F', 'x2': 'E', 'x3': 'H', 'x4': 'W', 'x5': 'D', 'x6': 'I', 'x7': 'B', 'x8': 'A', 'x9': 'r', 'x10': 'G'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick     score  ...      loss  complexity
+	0         0.000000  ...  0.999979           1
+	1         0.002216  ...  0.995556           3
+	2         0.007139  ...  0.988474           4
+	3         0.065199  ...  0.926082           5
+	4         0.055902  ...  0.828120           7
+	5         0.203328  ...  0.551423           9
+	6         0.007377  ...  0.543347          11
+	7         0.450111  ...  0.346415          12
+	8         0.113099  ...  0.276287          14
+	9         0.000037  ...  0.276277          15
+	10        0.584923  ...  0.153927          16
+	11  >>>>  0.154235  ...  0.113070          18
+	12        0.031308  ...  0.106207          20
+	13        0.012011  ...  0.103687          22
+	14        0.015650  ...  0.100491          24
+	15        0.000825  ...  0.100409          25
+	
+	[16 rows x 5 columns]
+]
+--------------------
+
+
+Found 22 iteration records in pysr_logs.log, final: 10
+Written 10 iterations to n_iterations.txt
+--------------------
+GT Equation #15:  phi = q / (4 * pi * e * r)
+Pred Equation #15:  phi = ((1.3877414e7 / r) * (q * (B + 637.1197))) + 1.8065866
+Score: 7.584443214565957, Loss: 0.00017135928, Complexity: 11
+
+Input Variable Order: {'x0': 'F', 'x1': 'e', 'x2': 'q', 'x3': 'A', 'x4': 'D', 'x5': 'E', 'x6': 'B', 'x7': 'G', 'x8': 'r', 'x9': 'H', 'x10': 'C'}
+PySR Model:  PySRRegressor.equations_ = [
+	   pick     score  ...      loss  complexity
+	0        0.000000  ...  0.826516           1
+	1        0.177182  ...  0.579900           3
+	2        0.001110  ...  0.579256           4
+	3        0.001505  ...  0.577516           6
+	4        0.025344  ...  0.548972           8
+	5        0.243798  ...  0.337124          10
+	6  >>>>  7.584443  ...  0.000171          11
+	
+	[7 rows x 5 columns]
+]
+--------------------
+
+
+Found 23 iteration records in pysr_logs.log, final: 50
+Written 50 iterations to n_iterations.txt
+--------------------
+GT Equation #16:  u = e * E^2 / 2
+Pred Equation #16:  u = (E * E) * 4.396738
+Score: 5.277372584050401, Loss: 0.003014455, Complexity: 5
+
+Input Variable Order: {'x0': 'B', 'x1': 'I', 'x2': 'e', 'x3': 'A', 'x4': 'E', 'x5': 'C', 'x6': 'H', 'x7': 'D', 'x8': 'F', 'x9': 'E', 'x10': 'G'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick     score  ...      loss  complexity
+	0         0.000000  ...  0.797282           1
+	1         0.143341  ...  0.598559           3
+	2         0.013734  ...  0.590395           4
+	3   >>>>  5.277373  ...  0.003014           5
+	4         0.035064  ...  0.002810           7
+	5         0.007864  ...  0.002766           9
+	6         0.002114  ...  0.002761          10
+	7         0.002662  ...  0.002753          11
+	8         0.012428  ...  0.002719          12
+	9         0.019890  ...  0.002666          13
+	10        0.010431  ...  0.002611          15
+	11        0.000457  ...  0.002608          17
+	
+	[12 rows x 5 columns]
+]
+--------------------
+
+
+Found 25 iteration records in pysr_logs.log, final: 13
+Written 13 iterations to n_iterations.txt
+--------------------
+GT Equation #17:  E = sig / (e * (1 + chi))
+Pred Equation #17:  E = ((55.57506 / ((chi - -1.0086416) / (sig * 140.29796))) * ((cos(B) + 1.4510371e7) - log(sin(sig) * 140.30516))) - -1.1857435
+Score: 0.09051095832594894, Loss: 7.020752e-05, Complexity: 22
+
+Input Variable Order: {'x0': 'chi', 'x1': 'C', 'x2': 'H', 'x3': 'e', 'x4': 'D', 'x5': 'A', 'x6': 'B', 'x7': 'E', 'x8': 'G', 'x9': 'sig', 'x10': 'F'}
+PySR Model:  PySRRegressor.equations_ = [
+	   pick         score  ...      loss  complexity
+	0        0.000000e+00  ...  0.814722           1
+	1        8.591891e-07  ...  0.814721           3
+	2        1.987620e-01  ...  0.547478           5
+	3        4.528917e-05  ...  0.547354          10
+	4        2.616207e+00  ...  0.040000          11
+	5        7.962744e-05  ...  0.039997          12
+	6        5.165960e+00  ...  0.000228          13
+	7        3.541478e-01  ...  0.000112          15
+	8        9.149219e-03  ...  0.000110          17
+	9  >>>>  9.051096e-02  ...  0.000070          22
+	
+	[10 rows x 5 columns]
+]
+--------------------
+
+
+Found 27 iteration records in pysr_logs.log, final: 6
+Written 6 iterations to n_iterations.txt
+--------------------
+GT Equation #18:  B = 2 * I / (4 * pi * e * r * c^2)
+Pred Equation #18:  B = (((((((-0.4500496 / (r / I)) / 0.009477242) * -1.7000224e7) / 0.7732458) + 1.2503383) / 0.53597736) / 0.97246164) + C
+Score: 2.1525958556310116, Loss: 8.741649e-05, Complexity: 19
+
+Input Variable Order: {'x0': 'E', 'x1': 'c', 'x2': 'I', 'x3': 'A', 'x4': 'B', 'x5': 'e', 'x6': 'G', 'x7': 'C', 'x8': 'F', 'x9': 'D', 'x10': 'r'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick     score  ...      loss  complexity
+	0         0.000000  ...  0.968896           1
+	1         0.061068  ...  0.857501           3
+	2         0.041166  ...  0.822918           4
+	3         0.000026  ...  0.822897           5
+	4         0.162983  ...  0.593992           7
+	5         0.006834  ...  0.585928           9
+	6         0.000661  ...  0.585155          11
+	7         0.008240  ...  0.580353          12
+	8         0.000913  ...  0.579294          14
+	9         2.431073  ...  0.050945          15
+	10        1.445287  ...  0.002830          17
+	11        1.324638  ...  0.000752          18
+	12  >>>>  2.152596  ...  0.000087          19
+	13        0.000002  ...  0.000087          20
+	14        0.011276  ...  0.000085          22
+	
+	[15 rows x 5 columns]
+]
+--------------------
+
+
+Found 29 iteration records in pysr_logs.log, final: 28
+Written 28 iterations to n_iterations.txt
+--------------------
+GT Equation #19:  U = - mu * B * cos(theta)
+Pred Equation #19:  U = mu * ((1.7782784e-6 - B) * cos(theta))
+Score: 7.887589086654761, Loss: 0.00020867128, Complexity: 8
+
+Input Variable Order: {'x0': 'E', 'x1': 'B', 'x2': 'C', 'x3': 'H', 'x4': 'A', 'x5': 'F', 'x6': 'B', 'x7': 'mu', 'x8': 'theta', 'x9': 'D', 'x10': 'G'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick     score  ...      loss  complexity
+	0         0.000000  ...  0.955095           1
+	1         0.003227  ...  0.948952           3
+	2         0.198300  ...  0.778258           4
+	3         0.168231  ...  0.555904           6
+	4         0.000002  ...  0.555903           7
+	5   >>>>  7.887589  ...  0.000209           8
+	6         0.007091  ...  0.000206          10
+	7         0.002528  ...  0.000205          12
+	8         0.007015  ...  0.000203          13
+	9         0.001900  ...  0.000201          19
+	10        0.006314  ...  0.000200          20
+	
+	[11 rows x 5 columns]
+]
+--------------------
+
+
+Found 30 iteration records in pysr_logs.log, final: 50
+Written 50 iterations to n_iterations.txt
+--------------------
+GT Equation #20:  U = - p * E * cos(theta)
+Pred Equation #20:  U = (theta * A) - ((cos(theta) * E) * p)
+Score: 0.08965107912359782, Loss: 0.002559087, Complexity: 10
+
+Input Variable Order: {'x0': 'E', 'x1': 'theta', 'x2': 'p', 'x3': 'A', 'x4': 'H', 'x5': 'D', 'x6': 'C', 'x7': 'G', 'x8': 'B', 'x9': 'F', 'x10': 'E'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick     score  ...      loss  complexity
+	0         0.000000  ...  0.999260           1
+	1         0.000564  ...  0.998133           3
+	2         0.005133  ...  0.993023           4
+	3         0.051139  ...  0.896480           6
+	4         2.839761  ...  0.003062           8
+	5   >>>>  0.089651  ...  0.002559          10
+	6         0.045412  ...  0.002337          12
+	7         0.033903  ...  0.002184          14
+	8         0.038637  ...  0.002021          16
+	9         0.013593  ...  0.001994          17
+	10        0.008036  ...  0.001962          19
+	11        0.013440  ...  0.001936          20
+	12        0.019039  ...  0.001900          21
+	13        0.041031  ...  0.001750          23
+	14        0.006145  ...  0.001739          24
+	
+	[15 rows x 5 columns]
+]
+--------------------
+
+
+Found 31 iteration records in pysr_logs.log, final: 50
+Written 50 iterations to n_iterations.txt
+--------------------
+GT Equation #21:  L = e * c * E^2
+Pred Equation #21:  L = (E * 0.0026538107) * E
+Score: 3.4002594693599715, Loss: 0.00055935705, Complexity: 5
+
+Input Variable Order: {'x0': 'A', 'x1': 'E', 'x2': 'F', 'x3': 'e', 'x4': 'D', 'x5': 'C', 'x6': 'E', 'x7': 'H', 'x8': 'B', 'x9': 'c', 'x10': 'G'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick     score  ...      loss  complexity
+	0         0.000000  ...  0.722018           1
+	1         0.181249  ...  0.502478           3
+	2   >>>>  3.400259  ...  0.000559           5
+	3         0.002937  ...  0.000556           7
+	4         0.000026  ...  0.000556           8
+	5         0.005166  ...  0.000553           9
+	6         0.002412  ...  0.000551          11
+	7         0.000027  ...  0.000551          12
+	8         0.004325  ...  0.000548          13
+	9         0.000924  ...  0.000548          14
+	10        0.001173  ...  0.000547          15
+	11        0.001573  ...  0.000546          16
+	12        0.001119  ...  0.000546          17
+	13        0.000027  ...  0.000546          18
+	14        0.000608  ...  0.000545          20
+	15        0.013514  ...  0.000538          21
+	
+	[16 rows x 5 columns]
+]
+--------------------
+
+
+Found 32 iteration records in pysr_logs.log, final: 50
+Written 50 iterations to n_iterations.txt
+--------------------
+GT Equation #22:  u = e * E^2
+Pred Equation #22:  u = (E * 8.789034) * E
+Score: 2.5353895864404112, Loss: 0.003663797, Complexity: 5
+
+Input Variable Order: {'x0': 'F', 'x1': 'A', 'x2': 'G', 'x3': 'e', 'x4': 'H', 'x5': 'B', 'x6': 'E', 'x7': 'E', 'x8': 'I', 'x9': 'D', 'x10': 'C'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick         score  ...      loss  complexity
+	0         0.000000e+00  ...  0.648504           1
+	1         5.269482e-02  ...  0.583637           3
+	2   >>>>  2.535390e+00  ...  0.003664           5
+	3         5.696184e-02  ...  0.003269           7
+	4         6.909740e-03  ...  0.003224           9
+	5         1.149709e-03  ...  0.003217          11
+	6         1.251991e-03  ...  0.003209          13
+	7         1.031485e-05  ...  0.003209          14
+	8         4.549788e-06  ...  0.003209          15
+	9         8.725645e-07  ...  0.003209          16
+	10        4.914656e-03  ...  0.003193          17
+	
+	[11 rows x 5 columns]
+]
+--------------------
+
+
+Found 33 iteration records in pysr_logs.log, final: 50
+Written 50 iterations to n_iterations.txt
+--------------------
+GT Equation #23:  w = g * q * B / (2 * m)
+Pred Equation #23:  w = (((g * (q / (m + m))) * B) - (cos(A) / 1.5785123)) - g
+Score: 0.12650756173254057, Loss: 0.04788988, Complexity: 16
+
+Input Variable Order: {'x0': 'm', 'x1': 'A', 'x2': 'g', 'x3': 'G', 'x4': 'q', 'x5': 'B', 'x6': 'B', 'x7': 'F', 'x8': 'D', 'x9': 'E', 'x10': 'C'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick     score  ...      loss  complexity
+	0         0.000000  ...  0.970644           1
+	1         0.007051  ...  0.957053           3
+	2         0.008881  ...  0.948590           4
+	3         0.076570  ...  0.878668           5
+	4         0.042322  ...  0.807355           7
+	5         0.193715  ...  0.665173           8
+	6         1.944137  ...  0.095193           9
+	7         0.145694  ...  0.071131          11
+	8         0.065693  ...  0.066608          12
+	9         0.095703  ...  0.060529          13
+	10        0.107663  ...  0.054351          14
+	11        0.000051  ...  0.054348          15
+	12  >>>>  0.126508  ...  0.047890          16
+	13        0.003485  ...  0.047557          18
+	14        0.018497  ...  0.045830          20
+	15        0.016957  ...  0.044302          22
+	16        0.003445  ...  0.043998          24
+	17        0.000051  ...  0.043995          25
+	
+	[18 rows x 5 columns]
+]
+--------------------
+
+
+Found 34 iteration records in pysr_logs.log, final: 50
+Written 50 iterations to n_iterations.txt
+--------------------
+GT Equation #24:  U = 2 * pi * g * mu * B * Jz / h
+Pred Equation #24:  U = B / (((B / exp(mu)) / g) / Jz)
+Score: 0.05870206129116225, Loss: 0.92637384, Complexity: 10
+
+Input Variable Order: {'x0': 'C', 'x1': 'A', 'x2': 'E', 'x3': 'B', 'x4': 'mu', 'x5': 'B', 'x6': 'F', 'x7': 'Jz', 'x8': 'D', 'x9': 'g', 'x10': 'h'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick         score  ...      loss  complexity
+	0         0.000000e+00  ...  0.998551           1
+	1         1.515733e-03  ...  0.995528           3
+	2         2.574241e-04  ...  0.995272           4
+	3         1.473979e-03  ...  0.992342           6
+	4         1.181128e-03  ...  0.990001           8
+	5         7.726024e-03  ...  0.982382           9
+	6   >>>>  5.870206e-02  ...  0.926374          10
+	7         2.416186e-03  ...  0.924138          11
+	8         1.098478e-02  ...  0.914042          12
+	9         2.554982e-03  ...  0.909384          14
+	10        1.979363e-07  ...  0.909383          15
+	11        7.244155e-03  ...  0.902819          16
+	12        2.873590e-02  ...  0.852396          18
+	13        1.246502e-05  ...  0.852374          20
+	14        9.972154e-07  ...  0.852373          22
+	15        1.687198e-04  ...  0.852229          23
+	16        5.979140e-03  ...  0.842098          25
+	
+	[17 rows x 5 columns]
+]
+--------------------
+
+
+Found 36 iteration records in pysr_logs.log, final: 0
+Written 0 iterations to n_iterations.txt
+--------------------
+GT Equation #25:  F = Y * A * Dl / l
+Pred Equation #25:  F = (((sin(Dl) / (((C / A) / C) / (0.90179676 + -0.114543654))) / -0.60731643) * Y) / (l * -1.3007046)
+Score: 4.8013794460747885, Loss: 8.374709e-05, Complexity: 20
+
+Input Variable Order: {'x0': 'E', 'x1': 'Dl', 'x2': 'Y', 'x3': 'D', 'x4': 'l', 'x5': 'C', 'x6': 'A', 'x7': 'F', 'x8': 'B', 'x9': 'A', 'x10': 'G'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick     score  ...      loss  complexity
+	0         0.000000  ...  0.429820           1
+	1         0.000452  ...  0.428849           6
+	2         0.007473  ...  0.425656           7
+	3         0.017977  ...  0.418073           8
+	4         0.007879  ...  0.414792           9
+	5         0.061477  ...  0.366802          11
+	6         0.067434  ...  0.342883          12
+	7         0.000321  ...  0.342444          16
+	8         3.500145  ...  0.010339          17
+	9         0.004360  ...  0.010294          18
+	10        0.010177  ...  0.010190          19
+	11  >>>>  4.801379  ...  0.000084          20
+	12        0.056996  ...  0.000079          21
+	
+	[13 rows x 5 columns]
+]
+--------------------
+
+
+Found 38 iteration records in pysr_logs.log, final: 1
+Written 1 iterations to n_iterations.txt
+--------------------
+GT Equation #26:  mu = Y / (2 * (1 + sig))
+Pred Equation #26:  mu = Y * (((((((cos((sig * 5.3965006) + -0.05048431) / 6.271971) * 0.52938765) / 5.361264) / exp(sig)) + 0.36494768) / exp(sig)) + 0.115271434)
+Score: 0.2195077212844223, Loss: 2.068746e-05, Complexity: 24
+
+Input Variable Order: {'x0': 'H', 'x1': 'Y', 'x2': 'C', 'x3': 'sig', 'x4': 'I', 'x5': 'G', 'x6': 'B', 'x7': 'D', 'x8': 'E', 'x9': 'A', 'x10': 'F'}
+PySR Model:  PySRRegressor.equations_ = [
+	   pick     score  ...      loss  complexity
+	0        0.000000  ...  0.936063           1
+	1        0.458928  ...  0.591555           2
+	2        2.736735  ...  0.038322           3
+	3        0.298917  ...  0.015631           6
+	4        0.138883  ...  0.011840           8
+	5        1.638311  ...  0.000447          10
+	6  >>>>  0.219508  ...  0.000021          24
+	
+	[7 rows x 5 columns]
+]
+--------------------
+
+
+Found 40 iteration records in pysr_logs.log, final: 5
+Written 5 iterations to n_iterations.txt
+--------------------
+GT Equation #27:  w = 4 * pi * mu * B / h
+Pred Equation #27:  w = ((sin(mu) * ((B / sin(h / 18.331993)) - (cos(exp(B / F)) - 0.050146583))) / 1.4586625) + h
+Score: 3.084562499388097, Loss: 0.00011945822, Complexity: 21
+
+Input Variable Order: {'x0': 'F', 'x1': 'G', 'x2': 'h', 'x3': 'B', 'x4': 'B', 'x5': 'E', 'x6': 'D', 'x7': 'C', 'x8': 'H', 'x9': 'mu', 'x10': 'A'}
+PySR Model:  PySRRegressor.equations_ = [
+	   pick         score  ...      loss  complexity
+	0        0.000000e+00  ...  0.805814           1
+	1        1.747727e-01  ...  0.568106           3
+	2        1.080790e-05  ...  0.568100           4
+	3        1.434509e-03  ...  0.567285           5
+	4        2.479042e-01  ...  0.210450           9
+	5        1.900693e-07  ...  0.210450          10
+	6        1.250833e-01  ...  0.163871          12
+	7        1.054742e+00  ...  0.057073          13
+	8        5.840442e-08  ...  0.057073          19
+	9  >>>>  3.084562e+00  ...  0.000119          21
+	
+	[10 rows x 5 columns]
+]
+--------------------
+
+
+Found 42 iteration records in pysr_logs.log, final: 0
+Written 0 iterations to n_iterations.txt
+--------------------
+GT Equation #28:  J = m * h / (2 * pi)
+Pred Equation #28:  J = ((m - 0.40134418) / 0.94824517) - -0.42309478
+Score: 3.1790221611359613, Loss: 1.1626842e-06, Complexity: 7
+
+Input Variable Order: {'x0': 'A', 'x1': 'I', 'x2': 'E', 'x3': 'C', 'x4': 'H', 'x5': 'F', 'x6': 'h', 'x7': 'B', 'x8': 'G', 'x9': 'D', 'x10': 'm'}
+PySR Model:  PySRRegressor.equations_ = [
+	   pick     score  ...      loss  complexity
+	0        0.000000  ...  0.571952           1
+	1        2.960098  ...  0.001536           3
+	2        0.413920  ...  0.000671           5
+	3  >>>>  3.179022  ...  0.000001           7
+	
+	[4 rows x 5 columns]
+]
+--------------------
+
+
+Found 43 iteration records in pysr_logs.log, final: 50
+Written 50 iterations to n_iterations.txt
+--------------------
+GT Equation #29:  k = 2 * pi * s / (N * b)
+Pred Equation #29:  k = (((((s * 6.139907) - (cos(log(b)) / 0.2811334)) / N) + -0.07156926) / b) - A
+Score: 0.15831051286723785, Loss: 0.054858185, Complexity: 17
+
+Input Variable Order: {'x0': 'H', 'x1': 'B', 'x2': 'F', 'x3': 'A', 'x4': 'G', 'x5': 's', 'x6': 'C', 'x7': 'b', 'x8': 'E', 'x9': 'N', 'x10': 'D'}
+PySR Model:  PySRRegressor.equations_ = [
+	    pick     score  ...      loss  complexity
+	0         0.000000  ...  1.000000           1
+	1         0.000003  ...  0.999997           2
+	2         0.092501  ...  0.911646           3
+	3         0.141229  ...  0.687315           5
+	4         0.776532  ...  0.145435           7
+	5         0.061061  ...  0.128716           9
+	6         0.017085  ...  0.126535          10
+	7         0.350470  ...  0.089126          11
+	8         0.043900  ...  0.085298          12
+	9         0.032848  ...  0.079875          14
+	10        0.059085  ...  0.075292          15
+	11  >>>>  0.158311  ...  0.054858          17
+	12        0.013187  ...  0.053430          19
+	13        0.013137  ...  0.052045          21
+	14        0.061561  ...  0.048937          22
+	15        0.000034  ...  0.048934          24
+	16        0.002029  ...  0.048835          25
+	
+	[17 rows x 5 columns]
+]
+--------------------
+
+

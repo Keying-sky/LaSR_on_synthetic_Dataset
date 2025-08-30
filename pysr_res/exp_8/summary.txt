@@ -1,0 +1,27 @@
+--------------------
+Starting Evaluation
+
+
+Compiling Julia backend...
+Found 2 iteration records in pysr_logs.log, final: 397
+Written 397 iterations to n_iterations.txt
+--------------------
+GT Equation #8:  y = (((-1.1088402764236214 + -1.2288853125480579) / (exp(y2) + y3)) - 0.40873735511015363) / 8.199685097544714
+Pred Equation #8:  y = -0.049842853 - (0.28509867 / (y3 + exp(y2)))
+Score: 16.645239065757792, Loss: 3.065856e-07, Complexity: 8
+
+Input Variable Order: {'x0': 'y5', 'x1': 'G', 'x2': 'D', 'x3': 'C', 'x4': 'y4', 'x5': 'B', 'x6': 'A', 'x7': 'E', 'x8': 'y1', 'x9': 'F', 'x10': 'y2', 'x11': 'y3'}
+PySR Model:  PySRRegressor.equations_ = [
+	   pick      score  ...          loss  complexity
+	0         0.000000  ...  3.032895e+01           1
+	1         0.000821  ...  3.027922e+01           3
+	2         0.006163  ...  3.009317e+01           4
+	3         1.701510  ...  5.489229e+00           5
+	4         0.027659  ...  5.193824e+00           7
+	5  >>>>  16.645239  ...  3.065856e-07           8
+	
+	[6 rows x 5 columns]
+]
+--------------------
+
+
